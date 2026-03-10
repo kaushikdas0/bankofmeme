@@ -166,6 +166,7 @@ PRs include: summary, closed issues, test results, performance metrics, and UI s
 │  ├─ Write code                                          │
 │  ├─ IDE Diagnostics → fix TS errors immediately         │
 │  ├─ Commit with issue refs (fixes #N)                   │
+│  ├─ Update README.md features table                     │
 │  └─ Repeat                                              │
 │                                                         │
 │  VALIDATE                                               │
@@ -216,6 +217,16 @@ bankofmeme/
 ├── CLAUDE.md               # AI workflow conventions
 └── README.md               # You are here
 ```
+
+---
+
+## Features
+
+<!-- This table is updated automatically as features are built. -->
+
+| Feature | Description | Phase |
+|---------|-------------|-------|
+| *Nothing shipped yet* | *Building Phase 1...* | — |
 
 ---
 

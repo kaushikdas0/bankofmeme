@@ -100,7 +100,18 @@ When using any library API for the first time or when unsure about usage:
 2. Never rely on training data for library APIs — always verify
 3. Especially important for: Tailwind v4, Motion v12, Recharts v3
 
-### 6. GitHub PRs — Code Review Gates
+### 6. README — Living Feature Log
+
+After any feature is built and committed, update `README.md`:
+
+1. Add the feature to the `## Features` table in README.md
+2. Format: `| Feature Name | One-liner description | Phase |`
+3. Keep features in build order (oldest first)
+4. This happens BEFORE the phase PR — the README is always current
+
+The README features table is the public-facing record of what the app can do right now.
+
+### 7. GitHub PRs — Code Review Gates
 
 At the end of each phase:
 
@@ -134,6 +145,7 @@ At the end of each phase:
 │  ├─ Write code                                          │
 │  ├─ IDE Diagnostics → fix TS errors immediately         │
 │  ├─ Commit with issue refs (fixes #N)                   │
+│  ├─ Update README.md features table                     │
 │  └─ Repeat                                              │
 │                                                         │
 │  VALIDATE                                               │
