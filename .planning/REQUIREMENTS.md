@@ -53,7 +53,7 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Layout & Responsive
 
-- [ ] **LAY-01**: Mobile-first responsive layout that works on phone, tablet, and desktop
+- [ ] **LAY-01**: Mobile-only layout with max-width container (centers on desktop, no responsive breakpoints)
 - [ ] **LAY-02**: Dashboard shell/layout with app header and navigation placeholder
 - [ ] **LAY-03**: Trust hierarchy — financial numbers always render with professional clarity
 
@@ -91,13 +91,41 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| (populated during roadmap creation) | | |
+| DS-01 | Phase 1 | Pending |
+| DS-02 | Phase 1 | Pending |
+| DS-03 | Phase 1 | Pending |
+| DS-04 | Phase 1 | Pending |
+| DS-05 | Phase 1 | Pending |
+| DS-06 | Phase 1 | Pending |
+| DS-07 | Phase 1 | Pending |
+| DS-08 | Phase 1 | Pending |
+| DATA-01 | Phase 1 | Pending |
+| DATA-02 | Phase 1 | Pending |
+| DATA-03 | Phase 1 | Pending |
+| DATA-04 | Phase 1 | Pending |
+| LAY-01 | Phase 1 | Pending |
+| LAY-02 | Phase 1 | Pending |
+| LAY-03 | Phase 1 | Pending |
+| DASH-01 | Phase 2 | Pending |
+| DASH-02 | Phase 2 | Pending |
+| DASH-03 | Phase 2 | Pending |
+| TXN-01 | Phase 2 | Pending |
+| TXN-02 | Phase 2 | Pending |
+| TXN-03 | Phase 2 | Pending |
+| TXN-04 | Phase 2 | Pending |
+| INS-01 | Phase 2 | Pending |
+| INS-02 | Phase 2 | Pending |
+| INS-03 | Phase 2 | Pending |
+| POL-01 | Phase 3 | Pending |
+| POL-02 | Phase 3 | Pending |
+| POL-03 | Phase 3 | Pending |
+| POL-04 | Phase 3 | Pending |
 
 **Coverage:**
-- v1 requirements: 23 total
-- Mapped to phases: 0
-- Unmapped: 23 ⚠️
+- v1 requirements: 29 total
+- Mapped to phases: 29
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-03-10*
-*Last updated: 2026-03-10 after initial definition*
+*Last updated: 2026-03-10 after roadmap creation*
